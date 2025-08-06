@@ -1,0 +1,16 @@
+langchain>=0.2.0
+langchain-community>=0.2.0
+faiss-cpu>=1.8.0
+rank_bm25>=0.2.2
+sentence-transformers>=2.2.2
+huggingface-hub>=0.23.0
+torch>=2.0.0
+transformers>=4.41.0
+tiktoken>=0.3.0
+pandas>=2.0.0
+numpy>=1.23.0
+scikit-learn>=1.2.0
+scipy>=1.10.0
+pydantic>=1.10.0
+python-dotenv>=1.0.0
+pymupdf>=1.23.0
